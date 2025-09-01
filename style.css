@@ -1,0 +1,19 @@
+body {
+  background-color: #f0f8ff; /* light blue background */
+  font-family: Arial, sans-serif; /* font */
+  text-align: center; /* center text */
+  padding: 50px; /* spacing */
+}
+
+h1 {
+  color: rgb(139, 0, 0); /* color of main heading */
+}
+
+h2 {
+  color: #ffffff; /* color of smaller heading */
+}
+
+p {
+  color: #333333; /* color of paragraph */
+  font-size: 18px; /* text size */
+}
